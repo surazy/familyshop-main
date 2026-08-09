@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "የቤተሰብ ሱቅ — Merchandise Inventory & Sales",
+  "short_name": "የቤተሰብ ሱቅ",
+  "description": "የቤተሰብ ሱቅ merchandise inventory, sales, credit and expense management.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a1a",
+  "theme_color": "#0a0a1a",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
